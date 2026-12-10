@@ -2,9 +2,21 @@
 
 两朵由摄像头手势驱动的粒子花，共用一套 WebGL 运行时。
 
+在线入口：<https://guoyanchao666-bit.github.io/html2/particle-flowers/>
+
 - 入口页：`index.html`（两张卡片分别进入两个版本）
 - 花信：`versions/rose/` — 玫瑰，完全张开时外层花瓣散作星场
 - 莲境：`versions/lotus/` — 莲花，约八万粒子铺成一池
+
+## 本地运行
+
+必须走 HTTP（浏览器禁止 `file://` 加载 ES 模块），摄像头还要求 `localhost` 或 HTTPS。
+
+```bash
+cd particle-flowers
+python3 -m http.server 8080
+# 浏览器打开 http://localhost:8080/
+```
 
 ## 目录结构
 
@@ -28,6 +40,10 @@ vendor/mediapipe/          MediaPipe Tasks Vision 1.2.0（vision_bundle.mjs）
 | 手部关键点模型 `hand_landmarker.task` | 7.5MB | `https://storage.googleapis.com/mediapipe-models/...` |
 
 两处地址在 `versions/*/src/gesture.js` 中集中定义，便于替换为自托管路径。
+
+需要**完全离线**（自托管 WASM 与模型）时，用姊妹仓库
+[guoyanchao666-bit/particle-flora](https://github.com/guoyanchao666-bit/particle-flora)：
+它提交了这两份资源，并提供 `scripts/fetch-assets.sh`，另有更完整的 `docs/` 与 `CHANGELOG`。
 
 ## 交互
 

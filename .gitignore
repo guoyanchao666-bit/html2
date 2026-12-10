@@ -1,0 +1,19 @@
+# 编辑器 / 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地服务与日志
+*.log
+.server.log
+
+# 压缩包与临时导出
+*.zip
+*.tar.gz
+*.bundle
+_vendor-tmp/
+_ref/
+
+# 依赖与构建产物（本项目零构建，保留以防本地误装）
+node_modules/
+_site/

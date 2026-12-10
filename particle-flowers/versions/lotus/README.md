@@ -6,24 +6,24 @@
 
 ## 在线预览
 
-- 在线预览：`https://particle-flora.app.workbuddy.host/versions/lotus/?sharecode=WLWWCF7ZD7`
+- 在线预览（GitHub Pages）：<https://guoyanchao666-bit.github.io/html2/particle-flowers/versions/lotus/>
 - 本仓库内路径：[`versions/lotus/`](./)
 
 ## 运行
 
-仓库根目录启动静态服务，访问 `/versions/lotus/`：
+在 **`particle-flowers/`** 目录启动静态服务，然后访问 `/versions/lotus/`：
 
 ```bash
-cd <项目根目录>
-python -m http.server 8080
-# http://localhost:8080/versions/lotus/
+cd particle-flowers
+python3 -m http.server 8080
+# 浏览器打开 http://localhost:8080/versions/lotus/
 ```
 
-首次克隆仓库时如果 `vendor/` 与 `models/` 为空，先在仓库根目录执行：
+摄像头需要 `localhost` 或 HTTPS。
 
-```bash
-bash scripts/fetch-assets.sh
-```
+本仓库（`html2`）已提交 `vendor/three`、`vendor/gsap`、`vendor/mediapipe/vision_bundle.mjs`，**不含** MediaPipe WASM 与手部模型：运行时从官方 CDN 加载，所以克隆下来即可直接打开，无需下载脚本。
+
+需要完全离线（自托管 WASM 与模型）时，用姊妹仓库 [guoyanchao666-bit/particle-flora](https://github.com/guoyanchao666-bit/particle-flora)，其中提供 `scripts/fetch-assets.sh`。
 
 ## 操作
 
