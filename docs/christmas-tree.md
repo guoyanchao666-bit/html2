@@ -81,8 +81,8 @@
 | 内容 | 位置 |
 | --- | --- |
 | 默认设置 `FUSION_DEFAULTS` | 第 32 行 |
-| 定制抽屉 HTML | 第 185–269 行 |
-| `To · 收件人` DOM | 第 186 行 |
+| 定制抽屉 HTML（`<aside id="atelier-drawer">`） | 第 202–259 行 |
+| `To · 收件人` DOM | 第 186 行（覆盖层）与第 250 行（抽屉输入） |
 | 抽屉样式 | 第 93 行 `<style id="atelier-source-style">` |
 | 舞台 / 抽屉融合样式 | 第 95 行 `<style id="fusion-style">` |
 | WebGL2 渲染分支 | 约第 893 行 |
