@@ -26,12 +26,11 @@
 
 | 动作 | 效果 |
 | --- | --- |
-| 手掌左右移动（照片贴在彩带上） | 整棵树跟着转，照片随彩带一起走 |
 | 手掌合上再展开 | 照片从彩带展开成一圈，进入选照片模式 |
-| 手掌左右移动（照片成环） | 转动照片环挑选，选中照片有流动星星粒子围边 |
+| 右手伸 1/2/3/4 指 | 圣诞树 / 星光云 / 圣诞花环 / 爱心 |
 | 再次合上再展开 | 照片回到树上彩带 |
-| 拇指食指捏合并**保持** | 选中照片全屏到屏幕中央 |
-| 松开手指 | 自动恢复原画面 |
+| 左手捏住 / 松开 | 依次放大照片 / 照片回到树上 |
+| 右手五指张开 | 散开并拖动星云 |
 
 手控采用 MediaPipe Hands，加入 One Euro 平滑、按掌宽归一的捏合阈值、开合切换带滞后防抖，丢手后自动重新校准。手势采样与渲染解耦：手掌旋转只更新角度、不触发整帧重绘；星粒子选框复用同一批节点、切换照片不再重建 DOM；照片布局缓存舞台尺寸，避免每帧读取布局。
 
@@ -47,6 +46,7 @@
 | v1 | 融合版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v1-fusion/) | 197,993 B |
 | v2 | 心意版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v2-heart/) | 200,933 B |
 | v3 | 手控丝带版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v3-hand-ribbon/) | 219,444 B |
+| V3.1 | 双手手势版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v3.1-two-hand/) | 233,430 B |
 
 **详细版本区别、开发历程、以及「想自己做一个」的思路与避坑指南，看 [版本档案馆](https://github.com/guoyanchao666-bit/html2/blob/main/christmas-tree/README.md)。**
 ## 📄 其他页面
