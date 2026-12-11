@@ -29,7 +29,7 @@ const SETTINGS = {
   maxRenderHeight: 1080,
   phases: { firstTouch: .78, secondTouch: 1.62, ribbonStart: 1.62, ribbonEnd: 6.80, crown: 7.25, decor: 7.38, title: 8.05 },
 };
-const FUSION_DEFAULTS = {"palette":0,"base":"#7dabe0","bright":"#d6edff","accent":"#ffdba8","mix":3,"glow":50,"twinkle":50,"ambient":50,"crown":0,"snow":2,"ribbon":true,"baubles":true,"wishes":false,"polaroids":false,"comets":false,"pool":true,"sleigh":false,"code":true,"opening":"Merry Christmas","badge":"N","wish":"平安喜乐","recipient":"特别的你","gift":"ticket","title":"圣诞大餐兑换券","signature":"有效期：一辈子 · To 你","volume":60,"paletteEdited":false};
+const FUSION_DEFAULTS = {"palette":0,"base":"#7dabe0","bright":"#d6edff","accent":"#ffdba8","mix":3,"glow":50,"twinkle":50,"ambient":50,"crown":0,"snow":2,"ribbon":true,"baubles":true,"wishes":false,"polaroids":false,"comets":false,"pool":true,"sleigh":false,"code":true,"opening":"Merry Christmas","badge":"N","wish":"平安喜乐","recipient":"Whale.","gift":"ticket","title":"圣诞大餐兑换券","signature":"有效期：一辈子 · To 你","volume":60,"paletteEdited":false};
 const fusion = {...FUSION_DEFAULTS};
   </script>
   <style>
@@ -247,7 +247,7 @@ const fusion = {...FUSION_DEFAULTS};
               <button type="button" class="text-button" data-action="remove-secret" hidden>移除图片</button>
             </section>
           </fieldset>
-        <fieldset class="options recipient-options"><legend>这份心意 · 送给</legend><label><span class="sr-only">To 收件人</span><input name="recipient" type="text" maxlength="40" placeholder="特别的你"></label><p class="recipient-note">留空隐藏；以安全纯文字显示在画面上方</p></fieldset></form>
+        <fieldset class="options recipient-options"><legend>这份心意 · 送给</legend><label><span class="sr-only">To 收件人</span><input name="recipient" type="text" maxlength="40" placeholder="Whale."></label><p class="recipient-note">留空隐藏；以安全纯文字显示在画面上方</p></fieldset></form>
         <section class="drawer-section"><h2>照片星环</h2>
           <div class="drawer-actions"><label class="atelier-upload">导入照片<input id="atelier-photos" type="file" accept="image/*" multiple></label>
             <button type="button" class="text-button" data-action="photos" aria-pressed="false">展开星环</button></div>
