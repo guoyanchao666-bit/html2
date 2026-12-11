@@ -18,37 +18,6 @@
 
 打开后建议**横屏**观看，保留原作 16:9 构图。
 
-## ✋ 摄像头手控怎么玩
-
-**👉 [点这里直接观看并体验手控](https://guoyanchao666-bit.github.io/html2/christmas-tree.html)**
-
-先打开「定制」导入照片，再点「启用手控」并允许前置摄像头。
-
-| 动作 | 效果 |
-| --- | --- |
-| 手掌合上再展开 | 照片从彩带展开成一圈，进入选照片模式 |
-| 右手伸 1/2/3/4 指 | 圣诞树 / 星光云 / 圣诞花环 / 爱心 |
-| 再次合上再展开 | 照片回到树上彩带 |
-| 左手捏住 / 松开 | 依次放大照片 / 照片回到树上 |
-| 右手五指张开 | 散开并拖动星云 |
-
-手控采用 MediaPipe Hands，加入 One Euro 平滑、按掌宽归一的捏合阈值、开合切换带滞后防抖，丢手后自动重新校准。手势采样与渲染解耦：手掌旋转只更新角度、不触发整帧重绘；星粒子选框复用同一批节点、切换照片不再重建 DOM；照片布局缓存舞台尺寸，避免每帧读取布局。
-
-隐私：只在主动启用后联网加载模型，摄像头画面仅在本机识别、不上传；停止、退后台或离开页面会立即关闭摄像头，重新打开页面不会自动启用。基础动画、定制、保存仍可完全离线使用。
-
-手部识别参考：[particle-flora 手势实现](https://github.com/guoyanchao666-bit/particle-flora/blob/main/versions/rose/src/gesture.js)。已通过 53 项合成手势 / DOM / 渲染桩回归测试；真实设备上的相机、识别准确度与运行帧率仍需体验验证。
-## 🎄 版本档案馆
-
-这个页面从「看得见」一路迭代到「用手势玩」，共 5 个版本，每个版本都是单文件 HTML，可单独在线打开。
-
-| 版本 | 名称 | 在线观看 | 体积 |
-| --- | --- | --- | --- |
-| v1 | 融合版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v1-fusion/) | 197,993 B |
-| v2 | 心意版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v2-heart/) | 200,933 B |
-| v3 | 手控丝带版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v3-hand-ribbon/) | 219,444 B |
-| V3.1 | 双手手势版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v3.1-two-hand/) | 233,430 B |
-
-**详细版本区别、开发历程、以及「想自己做一个」的思路与避坑指南，看 [版本档案馆](https://github.com/guoyanchao666-bit/html2/blob/main/christmas-tree/README.md)。**
 ## 📄 其他页面
 
 - [手控粒子花 · particle-flowers](https://guoyanchao666-bit.github.io/html2/particle-flowers/) — 摄像头手势驱动的 GPU 粒子花
