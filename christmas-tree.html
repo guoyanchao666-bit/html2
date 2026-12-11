@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <title>星光圣诞 · V3.1 双手版</title>
+  <title>星光圣诞 · 融合版</title>
   <script>
 // Main controls. Color channels run from 0 to 1; animation cues are in seconds.
 const SETTINGS = {
@@ -31,7 +31,6 @@ const SETTINGS = {
 };
 const FUSION_DEFAULTS = {"palette":0,"base":"#7dabe0","bright":"#d6edff","accent":"#ffdba8","mix":3,"glow":50,"twinkle":50,"ambient":50,"crown":0,"snow":2,"ribbon":true,"baubles":true,"wishes":false,"polaroids":false,"comets":false,"pool":true,"sleigh":false,"code":true,"opening":"Merry Christmas","badge":"N","wish":"平安喜乐","recipient":"特别的你","gift":"ticket","title":"圣诞大餐兑换券","signature":"有效期：一辈子 · To 你","volume":60,"paletteEdited":false};
 const fusion = {...FUSION_DEFAULTS};
-window.fusionVisual={expansion:1,expansionTarget:1,morph:0,morphTarget:0,weights:[1,0,0,0],scatter:0,scatterTarget:0};
   </script>
   <style>
     html, body { margin: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
@@ -95,21 +94,6 @@ window.fusionVisual={expansion:1,expansionTarget:1,morph:0,morphTarget:0,weights
 </style>
 <style id="fusion-style">html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}body{display:block}#atelier{width:100%;height:100%;display:grid;place-items:center;background:#000}.stage{position:relative;width:min(100vw,calc(100dvh * 16 / 9));aspect-ratio:16/9;flex:none;overflow:hidden}#fusion-ui{position:fixed;inset:0;pointer-events:none;z-index:10}#fusion-ui button,#fusion-ui input,#fusion-ui label,#atelier-drawer,.crystal-reveal{pointer-events:auto}#atelier-drawer{position:fixed}.atelier-tools,.atelier-utilities,.atelier-control-dock,.atelier-credit{position:fixed}.atelier-control-dock{bottom:max(18px,calc(env(safe-area-inset-bottom) + 14px));gap:5px}.atelier-start{min-height:44px;min-width:180px;font-size:12px}.atelier-start span{font-size:13px}.atelier-keys{max-width:90vw;text-align:center}.atelier-credit{font-size:9px;opacity:.7}.color-well{position:relative}.switch-row{min-height:44px}.text-button,.atelier-upload,.icon-button{min-height:44px}.crystal-reveal{position:fixed;--reveal:1;opacity:1;touch-action:auto;background:#01050bba}.reveal-close{width:44px;height:44px}.ticket-inner h2{white-space:pre-line}.mystery-image img{max-height:65dvh}.exit-show{position:fixed;z-index:30;bottom:max(12px,env(safe-area-inset-bottom));right:12px;border:1px solid #ffffff28;color:#cad9eb;background:#07101ba6;padding:10px 14px;border-radius:30px;opacity:.65}.recording .exit-show{display:block}.photo-orbit{position:fixed;z-index:8;inset:0;pointer-events:none}.orbit-photo{position:absolute;pointer-events:auto;left:50%;top:50%;width:clamp(54px,8vw,108px);aspect-ratio:4/5;padding:4px 4px 13px;border:1px solid #eee4d2a8;background:#e6e0d6;box-shadow:0 0 16px #abcfff33;border-radius:2px;will-change:transform}.orbit-photo img{display:block;width:100%;height:100%;object-fit:cover}.photo-orbit button:focus-visible{outline:3px solid #9bdfff}#photo-viewer{max-width:92vw;max-height:90dvh;padding:8px;background:#07101a;border:1px solid #bddef75c;border-radius:12px}#photo-viewer::backdrop{background:#000c}#photo-viewer img{max-width:86vw;max-height:78dvh;object-fit:contain;display:block}#photo-viewer button{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid #fff6;background:#000b;color:#fff}.fusion-toast{position:fixed;z-index:40;bottom:15%;left:50%;transform:translateX(-50%);max-width:86vw;width:max-content;padding:9px 14px;border:1px solid #c5dfff44;border-radius:12px;background:#081324ee;color:#e0ecff;text-align:center;font-size:12px;pointer-events:none}.fusion-toast:empty{display:none}.music-note{font-size:11px;color:var(--dim)}.recording .photo-orbit{z-index:8}#accents{touch-action:none}.stage{touch-action:none}#atelier-drawer:focus{outline:none}@media(max-width:767px){#atelier-drawer{height:min(68dvh,620px);padding-bottom:max(25px,env(safe-area-inset-bottom))}.atelier-credit{bottom:3px;right:10px;max-width:65vw;text-align:right}.atelier-keys{font-size:9px;color:#a9b8cb}.atelier-control-dock{bottom:max(28px,calc(env(safe-area-inset-bottom) + 24px))}.atelier-start small{font-size:8px}.atelier-tools{gap:4px}.atelier-utilities{max-width:45vw}.atelier-code{font-size:10px}}@media(max-height:480px){.atelier-control-dock{bottom:10px}.atelier-credit,.atelier-keys{display:none}.atelier-start{min-height:38px;min-width:160px}#atelier-drawer{top:5px;bottom:5px;height:auto}}#atelier-scrim{position:fixed;inset:0;z-index:9;background:transparent;pointer-events:auto;border:0;padding:0;background-color:transparent}.drawer-open #atelier-scrim{display:block}#atelier-scrim:not([hidden]){display:block}.fusion-recipient{position:absolute;z-index:4;left:0;right:0;top:7%;display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;font-family:var(--serif);color:#e6eefb;text-shadow:0 0 14px #0a1826e6,0 1px 8px #0a1826b0;opacity:0;transform:translateY(-8px);transition:opacity 1.2s ease .35s,transform 1.2s ease .35s}.fusion-recipient.visible{opacity:1;transform:none}.fusion-recipient .recipient-to{font-size:clamp(10px,1.5vw,15px);letter-spacing:.34em;text-indent:.34em;color:#bcd2ec;font-family:Georgia,serif;font-style:italic}.fusion-recipient .recipient-name{max-width:78%;overflow-wrap:anywhere;font-size:clamp(15px,2.4vw,26px);font-weight:300;letter-spacing:.12em;line-height:1.35}.fusion-recipient .recipient-line{width:min(148px,22%);height:1px;border:0;margin:1px 0 0;background:linear-gradient(90deg,transparent,#9db8d866 28%,#e8d9b866 50%,#9db8d866 72%,transparent)}.fusion-recipient.big .recipient-name{font-size:clamp(12px,1.9vw,22px)}.fusion-recipient.big .recipient-to{font-size:clamp(11px,1.8vw,18px)}@media(max-width:767px){.fusion-recipient{gap:3px;top:7%}}
 .recipient-options input{width:100%;min-height:44px;padding:9px 10px;border:1px solid #d8e7ff40;border-radius:6px;background:#060b14;color:#e4efff;font:inherit}.recipient-note{font-size:11px;color:var(--dim)}
-.hand-section p{font-size:11px;line-height:1.6;color:#c1cddd}.hand-buttons{display:flex;gap:8px;margin:10px 0}#hand-status{min-height:2em}#hand-preview{position:fixed;z-index:11;left:max(12px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));width:160px;padding:6px;border:1px solid #c9e2ff55;border-radius:12px;background:#07101eee;color:#dceaff;box-shadow:0 8px 25px #0008}#hand-video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px;transform:scaleX(-1);background:#000}#hand-preview-status{font-size:10px;line-height:1.5;margin:5px 2px;white-space:normal}#hand-preview-stop{width:100%;border:1px solid #c5d8ee55;border-radius:8px;background:#152235;color:#e6f2ff;min-height:36px}#photo-viewer{position:fixed;inset:0;margin:auto;width:max-content;height:max-content;box-shadow:0 20px 90px #000e,0 0 45px #b4d8ff33;z-index:50}#photo-viewer img{box-shadow:0 4px 30px #000c}.orbit-photo.hand-selected{isolation:isolate;box-shadow:0 0 25px #b9e4ff60}.hand-stars{position:absolute;inset:-11px;pointer-events:none;overflow:visible}.hand-stars i{position:absolute;left:0;top:0;width:5px;height:5px;background:#f7fbff;clip-path:polygon(50% 0,60% 36%,100% 50%,60% 61%,50% 100%,39% 61%,0 50%,39% 36%);filter:drop-shadow(0 0 4px #a6deff);offset-path:inset(0 round 5px);animation:hand-star-run 4s linear infinite,hand-star-light 1.3s ease-in-out infinite alternate;will-change:offset-distance;transform:scale(1.3)}@keyframes hand-star-run{to{offset-distance:100%}}@keyframes hand-star-light{to{opacity:.45;transform:scale(.6)}}@media(max-width:767px){#hand-preview{width:120px;bottom:105px;left:8px}#hand-preview-status{font-size:9px}.drawer-open #hand-preview{display:none}}@media(prefers-reduced-motion:reduce){.hand-stars i{animation:none;offset-distance:var(--star-distance)}}.photo-orbit.mode-belt .orbit-photo{transition:none}.photo-orbit.mode-ring .orbit-photo{transition:transform .22s ease-out}.photo-orbit .orbit-photo{position:absolute;will-change:transform;backface-visibility:hidden}@media(prefers-reduced-motion:reduce){.photo-orbit.mode-ring .orbit-photo{transition:none}}.photo-orbit.mode-belt .orbit-photo.hand-selected{box-shadow:0 0 22px #cfe9ff99}#hand-status{transition:opacity .2s}.photo-flight-trail{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:transparent;pointer-events:none;overflow:hidden}
-.photo-flight-trail i{position:absolute;width:9px;height:9px;background:#fff4d8;box-shadow:0 0 13px 4px #ffc77195;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:photo-spark .44s ease-out both}
-.photo-flight-trail i:nth-child(even){width:6px;height:6px;animation-duration:.34s}
-@keyframes photo-spark{from{opacity:1;transform:translate(-50%,-50%) scale(1.5)}to{opacity:0;transform:translate(-50%,12px) scale(.25) rotate(55deg)}}
-
-.photo-flight-trail i{width:5px;height:5px;animation:photo-stardust var(--life,.65s) ease-out both;box-shadow:0 0 12px 3px #ffc77185}
-.photo-flight-trail i:nth-child(even){width:3px;height:3px;animation-duration:var(--life,.65s)}
-.photo-flight-trail i.bright{width:11px;height:11px;background:#fff8e3}
-@keyframes photo-stardust{from{opacity:1;transform:translate(-50%,-50%) scale(1.25)}to{opacity:0;transform:translate(calc(-50% + var(--dx,0px)),calc(-50% + var(--dy,20px))) scale(.08) rotate(70deg)}}
-.photo-arrival-ring{position:absolute;width:150px;height:150px;border:1px solid #ffe4a6;border-radius:50%;box-shadow:0 0 24px #ffcb6870,inset 0 0 18px #ffcb6830;animation:photo-arrival .85s ease-out both}
-@keyframes photo-arrival{from{opacity:.8;transform:translate(-50%,-50%) scale(.12)}to{opacity:0;transform:translate(-50%,-50%) scale(2)}}
-@media(prefers-reduced-motion:reduce){.photo-flight-trail{display:none}}
-.orbit-photo{width:clamp(48px,6vw,86px);min-width:44px;min-height:44px;aspect-ratio:1;padding:5px;border-radius:50%;border:2px solid #deb66b;background:radial-gradient(circle at 30% 20%,#fff6d477,#9e702277 55%,#2b180eee);box-shadow:inset -7px -8px 13px #382104bb,inset 3px 3px 8px #fff0c9aa,0 0 14px #fbd99740;touch-action:none}.orbit-photo img{border-radius:50%;border:1px solid #fff2ca88;object-fit:cover}.orbit-photo:after{content:'';position:absolute;inset:3px;border-radius:50%;background:radial-gradient(ellipse at 25% 17%,#fff9df9c,transparent 40%);pointer-events:none}.hand-stars{opacity:0}.hand-selected .hand-stars{opacity:1}#photo-shortcuts{display:flex;gap:8px;overflow-x:auto;flex-wrap:nowrap;margin-top:12px;padding:4px 2px;max-width:100%}#photo-shortcuts button{flex:none;min-width:44px;min-height:44px;width:44px;height:44px;padding:3px;border-radius:50%;border:1px solid #c7a76b;background:#102017}#photo-shortcuts img{width:38px;height:38px;object-fit:cover;border-radius:50%}#photo-order-list{list-style:none;padding:0;margin:0}#photo-order-list li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:8px;padding:5px 0;border-top:1px solid #77856633}#photo-order-list img{width:34px;height:34px;object-fit:cover;border-radius:5px}#photo-order-list span{font-size:12px;overflow-wrap:anywhere}#photo-order-list select{min-height:44px;max-width:65px;background:#111b24;color:#f2d8a1}#photo-viewer::backdrop{background:#020b08a8;backdrop-filter:blur(4px)}.photo-frame{position:relative;padding:5px;border:1px solid #c9aa7080;border-radius:5px;background:#101b20;box-shadow:0 15px 65px #0009}.photo-glass{position:absolute;inset:-1px;padding:4px;pointer-events:none;border-radius:4px;background:linear-gradient(108deg,transparent 28%,#d6a75d 40%,#fff3ce 49%,#fffbf1 51%,#b5dbf5 54%,transparent 70%);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude}.photo-flying{animation:photo-fly-in .45s cubic-bezier(.22,.7,.25,1) both}@keyframes photo-fly-in{from{transform:translate(var(--flight-x),var(--flight-y)) scale(.08);opacity:.5}to{transform:none;opacity:1}}#photo-viewer button{z-index:3}.photo-arrival-ring{pointer-events:none}.photo-flight-trail{z-index:2}@media(prefers-reduced-motion:reduce){.photo-flying{animation:none}.photo-arrival-ring{display:none}}
-
-.photo-orbit.mode-belt .orbit-photo,.photo-orbit.mode-ring .orbit-photo{width:clamp(48px,6vw,86px);height:auto;min-width:44px;min-height:44px;aspect-ratio:1;padding:5px;border-radius:50%;border:2px solid #deb66b}.photo-orbit .hand-stars{opacity:0;pointer-events:none}.photo-orbit .hand-selected .hand-stars{opacity:1}.hand-stars i{animation-play-state:paused}.hand-selected .hand-stars i{animation-play-state:running}
 </style>
 <script id="fusion-palettes">const FUSION_PALETTES = [{"name":"原作极光银蓝","base":"#7dabe0","bright":"#d6edff","accent":"#ffdba8"},{"name":"香槟鎏金","base":"#d6a566","bright":"#ffe5bc","accent":"#aa6c37"},{"name":"暗夜粉雪","base":"#c08b95","bright":"#fae2de","accent":"#966873"},{"name":"冷银白雪","base":"#b2b7c3","bright":"#f6f8fa","accent":"#7e8997"},{"name":"祖母绿暗金","base":"#608f7f","bright":"#e6dab3","accent":"#a28a51"},{"name":"暮光紫罗兰","base":"#a192b9","bright":"#eee2f4","accent":"#736680"}];</script>
 <script type="application/json" id="fusion-data">{}</script>
@@ -267,11 +251,11 @@ window.fusionVisual={expansion:1,expansionTarget:1,morph:0,morphTarget:0,weights
         <section class="drawer-section"><h2>照片星环</h2>
           <div class="drawer-actions"><label class="atelier-upload">导入照片<input id="atelier-photos" type="file" accept="image/*" multiple></label>
             <button type="button" class="text-button" data-action="photos" aria-pressed="false">展开星环</button></div>
-          <p class="photo-notice" role="status"></p><ul class="atelier-photos"></ul><div id="photo-shortcuts" aria-label="照片快捷条"></div><h3>照片顺序</h3><ul id="photo-order-list"></ul>
+          <p class="photo-notice" role="status"></p><ul class="atelier-photos"></ul>
           <button type="button" class="text-button" data-action="clear-photos" hidden>清空照片</button>
         </section>
         <section class="drawer-section"><h2>演出与保存</h2><div class="drawer-actions"><button type="button" class="text-button" data-action="reset">重播演出</button><button type="button" class="text-button" data-action="pause">暂停动画</button><button type="button" class="text-button" data-action="save">保存定制 HTML</button><button type="button" class="text-button" data-action="restore">恢复原作</button></div><p class="atelier-link-note">横屏观看保留原作 16:9 构图。导入内容仅在本地处理；保存 HTML 会包含照片、图片与音乐。</p></section>
-        <section class="drawer-section"><h2>本地背景音乐</h2><div class="drawer-actions"><label class="atelier-upload">导入音乐<input id="atelier-music" type="file" accept="audio/*"></label><button type="button" class="text-button" data-action="music">播放音乐</button><button type="button" class="text-button" data-action="remove-music">移除音乐</button></div><label class="light-adjust">音量<input name="volume" type="range" min="0" max="100" value="60"></label><p class="music-note" role="status">未导入音乐</p></section><section class="drawer-section hand-section"><h2>摄像头手控</h2><p>需联网与 HTTPS（或localhost）。仅主动启用后使用摄像头；画面仅本机识别，不上传。</p><div class="hand-buttons"><button type="button" id="hand-enable" class="text-button">启用手控</button><button type="button" id="hand-stop" class="text-button" disabled>停止手控</button></div><p id="hand-status" role="status">手控未启用 · 可继续触屏操作</p><p>双掌拉开/合十：展开/收回；左手捏合：依次放大照片，松开归位；右手拇指收掌心，伸1/2/3/4指：树/星光云/花环/爱心，五指张开：散开拖星云。单手平移可旋转；可触屏点击照片球查看。</p></section><p class="atelier-status" role="status" aria-live="polite"></p>
+        <section class="drawer-section"><h2>本地背景音乐</h2><div class="drawer-actions"><label class="atelier-upload">导入音乐<input id="atelier-music" type="file" accept="audio/*"></label><button type="button" class="text-button" data-action="music">播放音乐</button><button type="button" class="text-button" data-action="remove-music">移除音乐</button></div><label class="light-adjust">音量<input name="volume" type="range" min="0" max="100" value="60"></label><p class="music-note" role="status">未导入音乐</p></section><p class="atelier-status" role="status" aria-live="polite"></p>
       </aside>
       
       <div class="crystal-reveal" role="dialog" aria-modal="true" aria-label="水晶球的礼物" hidden>
@@ -284,7 +268,7 @@ window.fusionVisual={expansion:1,expansionTarget:1,morph:0,morphTarget:0,weights
           <button type="button" class="reveal-close" aria-label="收起水晶球">✕</button>
         </div>
       </div>
-</div><button class="exit-show" type="button" hidden>退出展示</button><div class="photo-orbit" aria-label="照片星环" hidden></div><button id="atelier-scrim" type="button" aria-label="收起定制面板" tabindex="-1" hidden></button><dialog id="photo-viewer"><button type="button" aria-label="关闭照片">✕</button><div class="photo-frame"><img alt="照片预览"><span class="photo-glass" aria-hidden="true"></span></div></dialog><p class="fusion-toast" role="status" aria-live="polite"></p><audio id="fusion-audio" loop preload="metadata"></audio>
+</div><button class="exit-show" type="button" hidden>退出展示</button><div class="photo-orbit" aria-label="照片星环" hidden></div><button id="atelier-scrim" type="button" aria-label="收起定制面板" tabindex="-1" hidden></button><dialog id="photo-viewer"><button type="button" aria-label="关闭照片">✕</button><img alt="照片预览"></dialog><p class="fusion-toast" role="status" aria-live="polite"></p><audio id="fusion-audio" loop preload="metadata"></audio>
 <script>
   'use strict';
 const TAU = 2 * Math.PI;
@@ -494,11 +478,6 @@ const treeVertex = `#version 300 es
   layout(location = 0) in vec3 aPosition;
   layout(location = 1) in vec3 aOrigin;
   layout(location = 2) in vec4 aStyle;
-  layout(location = 3) in vec3 aCloud;
-  layout(location = 4) in vec3 aWreath;
-  layout(location = 5) in vec3 aHeart;
-  uniform vec4 uMorphWeights;
-  uniform float uMorph, uExpansion, uScatter;
   uniform float uGrowth;
   uniform vec3 uDust;
   uniform vec3 uSilver;
@@ -513,10 +492,7 @@ const treeVertex = `#version 300 es
   void main() {
     float seed = aStyle.z;
     float height = clamp(aPosition.y / TREE_HEIGHT, 0.0, 1.0);
-    vec3 morphPosition=aPosition*uMorphWeights.x+aCloud*uMorphWeights.y+aWreath*uMorphWeights.z+aHeart*uMorphWeights.w;
-    if(uMorph<.5 && uMorphWeights.x>.9999)morphPosition=aPosition;
-    morphPosition.xz*=1.+uScatter*.55;
-    vec3 target = turn(morphPosition, uRotation);
+    vec3 target = turn(aPosition, uRotation);
     target.xz *= 1.0 + .007 * sin(uTime * .93 + target.y * 3.1);
     float gather = 1.0;
     float opening = 1.0;
@@ -532,8 +508,6 @@ const treeVertex = `#version 300 es
       position = mix(approach, target, gather);
       position.y += sin(gather * 3.14159265) * (.019 + .069 * seed);
     }
-    position.xz*=mix(.12,1.,uExpansion);
-    position.y=mix(.72,position.y,mix(.12,1.,uExpansion));
     vec3 p = project(position);
     gl_Position = vec4(p.xy, 0.0, 1.0);
 
@@ -880,20 +854,6 @@ function createProgram(gl, vertexCode, fragmentCode, uniforms) {
   return { program, locations };
 }
 
-
-function makeMorphTargets(data){
- const n=data.length/10,result=new Float32Array(n*19);
- for(let i=0;i<n;i++){const j=i*10,k=i*19,seed=data[j+8],a=i*2.39996323,u=(i+.5)/n;
-  result.set(data.subarray(j,j+10),k);
-  const r=1.6*Math.cbrt(seed),v=(u*2-1),s=Math.sqrt(1-v*v);
-  result.set([Math.cos(a)*r*s,1.25+v*r*.75,Math.sin(a)*r*s],k+10);
-  const ring=1.15+.18*Math.sin(a*7);result.set([Math.cos(a)*ring,1.3+Math.sin(a)*ring,Math.sin(a*3)*.15],k+13);
-  const t=u*Math.PI*2,fill=.25+.75*Math.sqrt(seed);result.set([16*Math.sin(t)**3/13*fill,1.35+(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))/13*fill,Math.sin(a)*.15],k+16);
- }
- return result;
-}
-function tickFusionVisual(){const v=window.fusionVisual;if(!v)return;v.expansion+=(v.expansionTarget-v.expansion)*.13;if(Math.abs(v.expansionTarget-v.expansion)<.0001)v.expansion=v.expansionTarget;v.morph=v.morphTarget;for(let i=0;i<4;i++){const target=i===v.morphTarget?1:0;v.weights[i]+=(target-v.weights[i])*.10;if(Math.abs(target-v.weights[i])<.00001)v.weights[i]=target;}v.scatter+=(v.scatterTarget-v.scatter)*.1;}
-
 function createGeometry(gl, data, layout) {
   const vao = gl.createVertexArray();
   const buffer = gl.createBuffer();
@@ -935,7 +895,7 @@ function createWebGLScene(canvas, particles, rings) {
   if (!gl) return null;
 
   const common = ['uTime', 'uRotation', 'uAspect', 'uPixels', 'uViewOrientation', 'uViewFrame', 'uDust', 'uSilver', 'uWhite'];
-  const tree = createProgram(gl, treeVertex, pointFragment, [...common, 'uGrowth', 'uFestiveRed', 'uFestiveGold', 'uMix', 'uTwinkle', 'uMorphWeights', 'uMorph', 'uExpansion', 'uScatter']);
+  const tree = createProgram(gl, treeVertex, pointFragment, [...common, 'uGrowth', 'uFestiveRed', 'uFestiveGold', 'uMix', 'uTwinkle']);
   const floor = createProgram(gl, ringVertex, pointFragment, [...common, 'uRibbonStart']);
   const band = createProgram(gl, garlandVertex, garlandFragment, [...common, 'uLit', 'uTurns', 'uLaunchLift']);
   const threads = createProgram(gl, garlandDustVertex, pointFragment, [...common, 'uLit', 'uTurns', 'uLaunchLift', 'uChampagne', 'uFlowSpeed']);
@@ -943,8 +903,7 @@ function createWebGLScene(canvas, particles, rings) {
   const extract = createProgram(gl, fullScreenVertex, extractFragment, ['uSource', 'uTexel', 'uThreshold']);
   const blur = createProgram(gl, fullScreenVertex, blurFragment, ['uSource', 'uStep']);
   const composite = createProgram(gl, fullScreenVertex, compositeFragment, ['uSource', 'uBloom', 'uStrength', 'uTime']);
-  const morphParticles=makeMorphTargets(particles);
-  const trees = createGeometry(gl, morphParticles, [3, 3, 4, 3, 3, 3]);
+  const trees = createGeometry(gl, particles, [3, 3, 4]);
   const ringPoints = createGeometry(gl, rings, [4, 1]);
   const ribbon = createGeometry(gl, makeGarlandMesh(), [2]);
   const ribbonDust = createGeometry(gl, makeGarlandDust(SETTINGS.garlandParticles, SETTINGS.garlandStreams), [4]);
@@ -983,11 +942,6 @@ function createWebGLScene(canvas, particles, rings) {
     gl.uniform1f(u.uRotation, time * SETTINGS.rotationSpeed + (window.fusionRotation || 0));
     if(u.uMix) gl.uniform1f(u.uMix, fusion.mix);
     if(u.uTwinkle) gl.uniform1f(u.uTwinkle, fusion.twinkle);
-    const visual=window.fusionVisual;
-    if(u.uMorphWeights)gl.uniform4fv(u.uMorphWeights,visual.weights);
-    if(u.uMorph)gl.uniform1f(u.uMorph,visual.morph);
-    if(u.uExpansion)gl.uniform1f(u.uExpansion,visual.expansion);
-    if(u.uScatter)gl.uniform1f(u.uScatter,visual.scatter);
     gl.uniform1f(u.uAspect, canvas.width / canvas.height);
     gl.uniform1f(u.uPixels, Math.max(.62, canvas.height / 900));
     gl.uniform4fv(u.uViewOrientation, camera.orientation);
@@ -1030,7 +984,7 @@ function createWebGLScene(canvas, particles, rings) {
     if (time < SETTINGS.phases.secondTouch + 2.1) drawGeometry(lake, lakeDust, gl.POINTS, time, camera, opening);
     if (fusion.pool && time > SETTINGS.phases.ribbonStart + .9) drawGeometry(floor, ringPoints, gl.POINTS, time, camera, opening);
     if (opening.growth >= -.04) drawGeometry(tree, trees, gl.POINTS, time, camera, opening);
-    if (fusion.ribbon && window.fusionVisual.weights[0]>.98 && window.fusionVisual.expansion>.95 && opening.draw > -.02) {
+    if (fusion.ribbon && opening.draw > -.02) {
       drawGeometry(band, ribbon, gl.TRIANGLE_STRIP, time, camera, opening);
       drawGeometry(threads, ribbonDust, gl.POINTS, time, camera, opening);
     }
@@ -1404,7 +1358,6 @@ function createRadiantStar() {
 
 // The same projection and timeline keep the scene available with hardware acceleration off.
 function createCanvasScene(canvas, particles, rings) {
-  const morphData=makeMorphTargets(particles);
   const context = canvas.getContext('2d', { alpha: false });
   const rgb = (color) => `rgb(${color.map((channel) => Math.round(channel * 255)).join(' ')})`;
   let dust = rgb(SETTINGS.dustColor);
@@ -1458,12 +1411,8 @@ function createCanvasScene(canvas, particles, rings) {
       if (kind === 3) continue;
       const seed = particles[i + 8];
       const level = clamp(particles[i + 1] / TREE_HEIGHT);
-      const v=window.fusionVisual,w=v.weights,k=(i/10)*19,sc=.12+.88*v.expansion;
-      let mx=particles[i]*w[0]+morphData[k+10]*w[1]+morphData[k+13]*w[2]+morphData[k+16]*w[3];
-      let my=particles[i+1]*w[0]+morphData[k+11]*w[1]+morphData[k+14]*w[2]+morphData[k+17]*w[3];
-      let mz=particles[i+2]*w[0]+morphData[k+12]*w[1]+morphData[k+15]*w[2]+morphData[k+18]*w[3];
-      mx*=sc*(1+v.scatter*.55);mz*=sc*(1+v.scatter*.55);my=.72+(my-.72)*sc;
-      const targetX=mx*cosine-mz*sine,targetZ=mz*cosine+mx*sine;
+      const targetX = particles[i] * cosine - particles[i + 2] * sine;
+      const targetZ = particles[i + 2] * cosine + particles[i] * sine;
       let gather = 1, opening = 1;
       if (gathering) {
         const wake = growth - level + (seed - .5) * .056;
@@ -1475,10 +1424,10 @@ function createCanvasScene(canvas, particles, rings) {
         const fromX = particles[i + 3] * Math.cos(angle) - particles[i + 5] * Math.sin(angle);
         const fromZ = particles[i + 5] * Math.cos(angle) + particles[i + 3] * Math.sin(angle);
         const spread = 1.06 + .12 * seed;
-        project(mix(targetX * spread + fromX * .092, targetX, gather), my - (.043 + .138 * seed) * (1 - gather) + lift,
+        project(mix(targetX * spread + fromX * .092, targetX, gather), particles[i + 1] - (.043 + .138 * seed) * (1 - gather) + lift,
           mix(targetZ * spread + fromZ * .092, targetZ, gather));
       } else {
-        project(targetX, my, targetZ);
+        project(targetX, particles[i + 1], targetZ);
       }
       const lamp = kind === 1 || kind === 2;
       const festive = kind >= 4 && growth >= .92;
@@ -1605,7 +1554,7 @@ function createCanvasScene(canvas, particles, rings) {
     if (time < SETTINGS.phases.secondTouch + 2.1) paintLake(time, opening.star, pixelScale);
     if (fusion.pool && time > SETTINGS.phases.ribbonStart + .9) paintRings(time, pixelScale);
     paintTree(time, pixelScale, rotation, opening.growth);
-    if(fusion.ribbon && window.fusionVisual.weights[0]>.98 && window.fusionVisual.expansion>.95) paintRibbon(time, pixelScale, rotation, opening.draw, opening.launchLift);
+    if(fusion.ribbon) paintRibbon(time, pixelScale, rotation, opening.draw, opening.launchLift);
   }
   return { resize, draw };
 }
@@ -2851,8 +2800,8 @@ function createOverlay(canvas, options = {}) {
     const scaleY = canvas.height / height;
     context.setTransform(scaleX, 0, 0, scaleY, 0, 0);
     context.clearRect(0, 0, width, height);
-    if(fusion.baubles && window.fusionVisual.weights[0]>.98 && window.fusionVisual.expansion>.95) drawBaubles(context, time, camera);
-    if(fusion.baubles && window.fusionVisual.weights[0]>.98 && window.fusionVisual.expansion>.95) drawDecor(context, time, camera);
+    if(fusion.baubles) drawBaubles(context, time, camera);
+    if(fusion.baubles) drawDecor(context, time, camera);
     drawSnow(time);
     if(fusion.crown===0 || time<SETTINGS.phases.crown) drawStar(context, time, opening.star, camera);
     if(fusion.opening.trim()==="Merry Christmas") drawGreeting(context, time, scaleY, { start: titleAt, duration: 1.50, baseline: titleY, width: 550 });
@@ -2914,7 +2863,6 @@ try {
 }
 
 function paint(time) {
-  tickFusionVisual();
   const opening = sampleOpening(time);
   const camera = cameraAt(time, reducedMotion.matches);
   backdrop.draw(time);
@@ -2989,14 +2937,14 @@ if (qa !== null) {
 paint(elapsed);
 resume();
   </script>
-<aside id="hand-preview" aria-label="镜像手控预览" hidden><video id="hand-video" muted playsinline></video><p id="hand-preview-status"></p><button id="hand-preview-stop" type="button">停止摄像头</button></aside><script id="fusion-bridge">
+<script id="fusion-bridge">
 /* Fusion bridge: UI from input A -> renderer from input B. No libraries, network or camera. */
 (() => {
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const root=$('#atelier'), drawer=$('#atelier-drawer'), form=$('.atelier-form'), custom=$('.atelier-custom'), scrim=$('#atelier-scrim');
 const audio=$('#fusion-audio'), orbit=$('.photo-orbit'), viewer=$('#photo-viewer');
-let photos=[], secret=null, music=null, expanded=false, toastTimer, priorFocus, giftFocus, selectedPhoto=0, handEnabled=false, photoEpoch=0, photoMode='belt';
+let photos=[], secret=null, music=null, expanded=false, toastTimer, priorFocus, giftFocus;
 const original={dustColor:[.49,.67,.88],silverColor:[.84,.93,1],whiteColor:[.98,.99,1],champagneColor:[1,.86,.66],festiveRed:[1,.21,.29],festiveGold:[1,.75,.31]};
 let saved={}; try{saved=JSON.parse($('#fusion-data').textContent||'{}');}catch{}
 // Validate settings loaded from an exported document; local storage is deliberately not used.
@@ -3068,38 +3016,13 @@ function toggleShow(force){const active=typeof force==='boolean'?force:!root.cla
 function replay(){elapsed=0;window.fusionRotation=0;frozen=false;lastStamp=undefined;toggleGift(false);openDrawer(false);repaint();resume();$('.atelier-start span').textContent='重播演出';notice(reducedMotion.matches?'系统已减少动态，展示完成树形':'星光演出已开始');}
 function pause(){frozen=!frozen;if(frozen){if(pending)cancelAnimationFrame(pending);pending=0;}else resume();$('[data-action=pause]').textContent=frozen?'继续动画':'暂停动画';notice(frozen?'动画已暂停':'动画已继续');}
 function togglePhotos(){if(!photos.length){notice('请先导入照片，再展开星环');return;}expanded=!expanded;renderPhotos();repaint();}
-/* Star particles are built once per card; selection only flips a class, so switching photos costs no DOM work. */
-function ensureStars(card){
- if(card.querySelector('.hand-stars'))return;
- const stars=document.createElement('span');stars.className='hand-stars';stars.setAttribute('aria-hidden','true');
- for(let n=0;n<28;n++){const p=document.createElement('i');p.style.animationDelay=(-n*4/28)+'s,'+(-n*.13)+'s';p.style.setProperty('--star-distance',(n/28*100)+'%');stars.append(p);}
- card.append(stars);
-}
-function selectPhoto(index){
- if(!photos.length){selectedPhoto=0;return;}
- selectedPhoto=((index%photos.length)+photos.length)%photos.length;
- for(const [i,card]of Array.from(orbit.children).entries()){
-  const on=i===selectedPhoto;
-  ensureStars(card);
-  card.classList.toggle('hand-selected',on);card.setAttribute('aria-current',String(on));
- }
-}
-function clearViewerImage(){const img=viewer.querySelector('img');img.removeAttribute('src');img.alt='照片预览';}
-let flightTimer=null;
-function cleanupFlight(){clearTimeout(flightTimer);viewer.querySelectorAll('.photo-flight-trail,.photo-arrival-ring').forEach(el=>el.remove());}
-function animatePhoto(index){cleanupFlight();if(reducedMotion.matches)return;const source=orbit.children[index]?.getBoundingClientRect();if(!source)return;const trail=document.createElement('div');trail.className='photo-flight-trail';trail.setAttribute('aria-hidden','true');for(let n=0;n<24;n++){const p=document.createElement('i'),t=n/23;p.style.left=(source.left+source.width/2+(innerWidth/2-source.left-source.width/2)*t)+'px';p.style.top=(source.top+source.height/2+(innerHeight/2-source.top-source.height/2)*t)+'px';p.style.setProperty('--dx',(Math.random()*50-25)+'px');p.style.setProperty('--dy',(15+Math.random()*50)+'px');p.style.animationDelay=(t*.25)+'s';trail.append(p);}const ring=document.createElement('span');ring.className='photo-arrival-ring';ring.style.left='50%';ring.style.top='50%';viewer.append(trail,ring);const img=viewer.querySelector('img');img.style.setProperty('--flight-x',(source.left+source.width/2-innerWidth/2)+'px');img.style.setProperty('--flight-y',(source.top+source.height/2-innerHeight/2)+'px');img.classList.remove('photo-flying');img.classList.add('photo-flying');flightTimer=setTimeout(cleanupFlight,1200);}
-viewer.addEventListener('animationend',e=>{if(e.target.classList?.contains('photo-arrival-ring'))cleanupFlight();});window.addEventListener('pagehide',cleanupFlight);
-function closePhoto(){cleanupFlight();if(viewer.open)viewer.close();clearViewerImage();}
-function showPhoto(index){if(!photos.length)return;selectPhoto(index);const p=photos[selectedPhoto];viewer.querySelector('img').src=p.data;viewer.querySelector('img').alt=p.name;if(viewer.showModal){if(!viewer.open)viewer.showModal();animatePhoto(selectedPhoto);}else notice('当前浏览器不支持照片弹窗');}
-function renderPhotoControls(){const shortcuts=$('#photo-shortcuts'),order=$('#photo-order-list');shortcuts.replaceChildren();order.replaceChildren();photos.forEach((p,i)=>{const b=document.createElement('button'),img=document.createElement('img');b.type='button';b.setAttribute('aria-label','查看 '+p.name);img.src=p.data;img.alt=p.name;b.append(img);b.onclick=()=>showPhoto(i);shortcuts.append(b);const li=document.createElement('li'),thumb=document.createElement('img'),name=document.createElement('span'),select=document.createElement('select');thumb.src=p.data;thumb.alt='';name.textContent=p.name;select.setAttribute('aria-label',p.name+' 排序');photos.forEach((_,n)=>{const opt=document.createElement('option');opt.value=String(n);opt.textContent=String(n+1);select.append(opt);});select.value=String(i);select.onchange=()=>{const target=Number(select.value);if(!Number.isInteger(target)||target<0||target>=photos.length)return;++photoEpoch;closePhoto();const moved=photos.splice(i,1)[0];photos.splice(target,0,moved);selectedPhoto=target;renderPhotos();};li.append(thumb,name,select);order.append(li);});}
-function renderPhotos(){renderPhotoControls();
+function renderPhotos(){
  const list=$('.atelier-photos');list.replaceChildren();orbit.replaceChildren();
  photos.forEach((p,i)=>{
-  const li=document.createElement('li'),img=document.createElement('img'),del=document.createElement('button');img.src=p.data;img.alt=p.name;del.type='button';del.textContent='×';del.setAttribute('aria-label','移除照片 '+(i+1));del.onclick=()=>{++photoEpoch;closePhoto();photos.splice(i,1);renderPhotos();repaint();};li.append(img,del);list.append(li);
-  const card=document.createElement('button'),pic=document.createElement('img');card.type='button';card.className='orbit-photo';card.setAttribute('aria-label','查看照片 '+(i+1));pic.src=p.data;pic.alt=p.name;card.append(pic);let down=null,drag=false;card.onpointerdown=e=>{down={x:e.clientX,y:e.clientY};drag=false;card.setPointerCapture?.(e.pointerId);};card.onpointermove=e=>{if(!down)return;const dx=e.clientX-down.x;if(Math.hypot(dx,e.clientY-down.y)>7){drag=true;window.fusionRotation=(window.fusionRotation||0)-dx/Math.max(160,stageBox?.width||640)*TAU;down={x:e.clientX,y:e.clientY};}};card.onpointerup=()=>{down=null;};card.onpointercancel=()=>{down=null;drag=true;};card.onclick=()=>{if(!drag)showPhoto(i);drag=false;};ensureStars(card);orbit.append(card);
+  const li=document.createElement('li'),img=document.createElement('img'),del=document.createElement('button');img.src=p.data;img.alt=p.name;del.type='button';del.textContent='×';del.setAttribute('aria-label','移除照片 '+(i+1));del.onclick=()=>{photos.splice(i,1);renderPhotos();repaint();};li.append(img,del);list.append(li);
+  const card=document.createElement('button'),pic=document.createElement('img');card.type='button';card.className='orbit-photo';card.setAttribute('aria-label','查看照片 '+(i+1));pic.src=p.data;pic.alt=p.name;card.append(pic);card.onclick=()=>{viewer.querySelector('img').src=p.data;viewer.querySelector('img').alt=p.name;if(viewer.showModal)viewer.showModal();else notice('当前浏览器不支持照片弹窗');};orbit.append(card);
  });
- if(!photos.length){nextIndex=-1;expanded=false;photoMode='belt';orbit.classList.remove('mode-ring');orbit.classList.add('mode-belt');}else if(handEnabled)expanded=true;
- orbit.hidden=!expanded;if(expanded&&photos.length)setPhotoMode(photoMode);selectPhoto(selectedPhoto);
+ if(!photos.length)expanded=false;orbit.hidden=!expanded;
  $('[data-action=photos]').textContent=expanded?'收起星环':'展开星环';$('[data-action=photos]').setAttribute('aria-pressed',String(expanded));
  $('[data-action=clear-photos]').hidden=!photos.length;
  $('.photo-notice').textContent=photos.length?'已导入 '+photos.length+' / 12 张，点击照片放大':'最多 12 张 · 图片自动压缩 · 仅本地处理';
@@ -3107,25 +3030,25 @@ function renderPhotos(){renderPhotoControls();
 function readFile(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(Error('文件读取失败'));reader.readAsDataURL(file);});}
 function loadImage(url){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error('图片格式无法解码，请选择 JPEG / PNG / WebP'));img.src=url;});}
 async function importImage(file){if(!file.type.startsWith('image/'))throw Error('请选择图片文件');if(file.size>20*1024*1024)throw Error('单张图片请小于 20MB');const img=await loadImage(await readFile(file));if(!img.naturalWidth||!img.naturalHeight)throw Error('图片尺寸无效');const ratio=Math.min(1,1200/Math.max(img.naturalWidth,img.naturalHeight)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.naturalWidth*ratio));c.height=Math.max(1,Math.round(img.naturalHeight*ratio));const ctx=c.getContext('2d');ctx.fillStyle='#10121a';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);return{name:file.name,data:c.toDataURL('image/jpeg',.84)};}
-$('#atelier-photos').onchange=async e=>{const epoch=++photoEpoch,files=Array.from(e.target.files||[]);try{for(const file of files){if(epoch!==photoEpoch)return;if(photos.length>=12){notice('最多 12 张照片');break;}const photo=await importImage(file);if(epoch!==photoEpoch)return;if(photos.length>=12)break;photos.push(photo);}if(epoch===photoEpoch){expanded=photos.length>0;setPhotoMode('belt');renderPhotos();notice('照片导入完成，共 '+photos.length+' 张');}}catch(err){if(epoch===photoEpoch){renderPhotos();notice(err.message);}}finally{if(epoch===photoEpoch){e.target.value='';repaint();}}};
+$('#atelier-photos').onchange=async e=>{const files=Array.from(e.target.files||[]);try{for(const file of files){if(photos.length>=12){notice('最多 12 张照片');break;}photos.push(await importImage(file));}renderPhotos();notice('照片导入完成，共 '+photos.length+' 张');}catch(err){renderPhotos();notice(err.message);}finally{e.target.value='';repaint();}};
 $('#atelier-music').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(!f.type.startsWith('audio/'))throw Error('请选择音频文件');if(f.size>20*1024*1024)throw Error('音乐请小于 20MB');audio.pause();music={name:f.name,data:await readFile(f)};audio.src=music.data;apply();notice('音乐已导入，点击播放音乐开始');}catch(err){notice(err.message);}finally{e.target.value='';}};
 async function toggleMusic(){if(!music){notice('请先导入本地音乐');return;}if(!audio.paused){audio.pause();apply();return;}try{await audio.play();apply();notice('音乐正在播放');}catch{notice('浏览器未能播放：请再次点击，或改用 MP3 / AAC 音频');}}
 audio.addEventListener('error',()=>{notice('音频解码失败，请换用浏览器支持的 MP3 / AAC');$('[data-action=music]').textContent='播放音乐';});
 async function extract(){if(!photos.length){notice('先导入一张照片再吸取配色');return;}try{const img=await loadImage(photos[0].data),c=document.createElement('canvas');c.width=c.height=32;const ctx=c.getContext('2d');ctx.drawImage(img,0,0,32,32);const data=ctx.getImageData(0,0,32,32).data,bins=new Map();for(let i=0;i<data.length;i+=4){const k=[data[i]>>5,data[i+1]>>5,data[i+2]>>5].join(',');const v=bins.get(k)||{sum:[0,0,0],count:0};v.count++;for(let j=0;j<3;j++)v.sum[j]+=data[i+j];bins.set(k,v);}const colors=[...bins.values()].sort((a,b)=>b.count-a.count).slice(0,3).map(v=>'#'+v.sum.map(x=>Math.round(x/v.count).toString(16).padStart(2,'0')).join(''));for(const [i,k]of ['base','bright','accent'].entries())fusion[k]=colors[i]||colors[0];fusion.paletteEdited=true;apply();notice('已吸取第一张照片的三种主要颜色');}catch(err){notice('配色提取失败：'+err.message);}}
 function save(){
- try{const clone=document.documentElement.cloneNode(true);clone.querySelectorAll('.hand-stars,.photo-flight-trail,.photo-arrival-ring').forEach(el=>el.remove());const preview=clone.querySelector('#hand-preview');if(preview)preview.hidden=true;const hv=clone.querySelector('#hand-video');if(hv){hv.removeAttribute('src');hv.removeAttribute('autoplay');}const he=clone.querySelector('#hand-enable');if(he)he.disabled=false;const hs=clone.querySelector('#hand-stop');if(hs)hs.disabled=true;const st=clone.querySelector('#hand-status');if(st)st.textContent='手控未启用 · 需要联网与 HTTPS';const payload={settings:{...fusion},photos:photos.map(({name,data})=>({name,data})),secret,music};clone.querySelector('#fusion-data').textContent=JSON.stringify(payload).replace(/</g,'\\u003c');
- clone.querySelector('.photo-orbit').replaceChildren();clone.querySelector('.photo-orbit').className='photo-orbit mode-belt';clone.querySelector('.atelier-photos').replaceChildren();clone.querySelector('#photo-shortcuts').replaceChildren();clone.querySelector('#photo-order-list').replaceChildren();clone.querySelector('.fusion-toast').textContent='';clone.querySelector('#fusion-audio').removeAttribute('src');clone.querySelector('#atelier').classList.remove('drawer-open','recording');clone.querySelector('#atelier-scrim').hidden=true;clone.querySelector('.fusion-recipient').classList.remove('visible');clone.querySelector('#atelier-drawer').setAttribute('inert','');clone.querySelector('#atelier-drawer').setAttribute('aria-hidden','true');clone.querySelector('.crystal-reveal').hidden=true;clone.querySelector('.exit-show').hidden=true;clone.querySelector('#photo-viewer').removeAttribute('open');clone.querySelector('#photo-viewer img').removeAttribute('src');clone.querySelector('#photo-viewer img').alt='照片预览';clone.querySelector('#photo-viewer img').removeAttribute('style');clone.querySelector('#photo-viewer img').classList.remove('photo-flying');
+ try{const clone=document.documentElement.cloneNode(true);const payload={settings:{...fusion},photos:photos.map(({name,data})=>({name,data})),secret,music};clone.querySelector('#fusion-data').textContent=JSON.stringify(payload).replace(/</g,'\\u003c');
+ clone.querySelector('.photo-orbit').replaceChildren();clone.querySelector('.atelier-photos').replaceChildren();clone.querySelector('.fusion-toast').textContent='';clone.querySelector('#fusion-audio').removeAttribute('src');clone.querySelector('#atelier').classList.remove('drawer-open','recording');clone.querySelector('#atelier-scrim').hidden=true;clone.querySelector('.fusion-recipient').classList.remove('visible');clone.querySelector('#atelier-drawer').setAttribute('inert','');clone.querySelector('#atelier-drawer').setAttribute('aria-hidden','true');clone.querySelector('.crystal-reveal').hidden=true;clone.querySelector('.exit-show').hidden=true;clone.querySelector('#photo-viewer').removeAttribute('open');
  const blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='星光圣诞-我的定制版.html';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);notice('已请求浏览器下载；定制照片和音乐包含在文件内');
  }catch(err){notice('保存失败：'+err.message);}
 }
-const actions={close:()=>openDrawer(false),inspire:()=>{const i=1+Math.floor(Math.random()*(FUSION_PALETTES.length-1));Object.assign(fusion,FUSION_PALETTES[i],{palette:i,paletteEdited:true});fusion.glow=30+Math.round(Math.random()*50);apply();notice('新配色已应用，不改变原作树形');},photos:togglePhotos,reset:replay,pause,save,restore:()=>{Object.assign(fusion,FUSION_DEFAULTS);window.fusionRotation=0;apply();notice('已恢复第二份原作视觉，照片与音乐保留');},code:()=>{fusion.code=!fusion.code;apply();},extract,'remove-secret':()=>{secret=null;apply();},'clear-photos':()=>{++photoEpoch;closePhoto();photos=[];renderPhotos();repaint();notice('照片已清空');},'preview-gift':()=>toggleGift(true),music:toggleMusic,'remove-music':()=>{audio.pause();audio.removeAttribute('src');audio.load();music=null;apply();notice('音乐已移除');}};
+const actions={close:()=>openDrawer(false),inspire:()=>{const i=1+Math.floor(Math.random()*(FUSION_PALETTES.length-1));Object.assign(fusion,FUSION_PALETTES[i],{palette:i,paletteEdited:true});fusion.glow=30+Math.round(Math.random()*50);apply();notice('新配色已应用，不改变原作树形');},photos:togglePhotos,reset:replay,pause,save,restore:()=>{Object.assign(fusion,FUSION_DEFAULTS);window.fusionRotation=0;apply();notice('已恢复第二份原作视觉，照片与音乐保留');},code:()=>{fusion.code=!fusion.code;apply();},extract,'remove-secret':()=>{secret=null;apply();},'clear-photos':()=>{photos=[];renderPhotos();repaint();notice('照片已清空');},'preview-gift':()=>toggleGift(true),music:toggleMusic,'remove-music':()=>{audio.pause();audio.removeAttribute('src');audio.load();music=null;apply();notice('音乐已移除');}};
 for(const el of $$('[data-action]')){if(!actions[el.dataset.action])throw Error('Unbound action: '+el.dataset.action);el.onclick=actions[el.dataset.action];}
 custom.onclick=()=>openDrawer(!root.classList.contains('drawer-open'));$('.atelier-start').onclick=replay;$('.atelier-record').onclick=()=>toggleShow();$('.exit-show').onclick=()=>toggleShow(false);$('.crystal-trigger')?.addEventListener('click',()=>toggleGift());
 // 2. Outside-click close: the scrim sits behind the drawer, captures only genuine taps/clicks, and never swallows edits or scrolls inside the panel.
 scrim.addEventListener('click',()=>{if(root.classList.contains('drawer-open'))openDrawer(false);});
 
 $('.atelier-code').onclick=actions.code;$('.reveal-close').onclick=()=>toggleGift(false);$('.crystal-reveal').onclick=e=>{if(e.target===$('.crystal-reveal'))toggleGift(false);};
-viewer.querySelector('button').onclick=closePhoto;viewer.addEventListener('click',e=>{if(e.target===viewer)closePhoto();});viewer.addEventListener('close',clearViewerImage);
+viewer.querySelector('button').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
 $('#atelier-secret').onchange=async e=>{try{if(e.target.files[0]){secret=await importImage(e.target.files[0]);fusion.gift='image';apply();notice('神秘图片已准备好');}}catch(err){notice(err.message);}finally{e.target.value='';}};
 function handleInput(e){const el=e.target,n=el.name;if(!n)return;if(n.endsWith('Hex')){if(!/^#[0-9a-f]{6}$/i.test(el.value))return;fusion[n.slice(0,-3)]=el.value;fusion.paletteEdited=true;}
  else if(n==='palette'){const i=Number(el.value);Object.assign(fusion,{palette:i,base:FUSION_PALETTES[i].base,bright:FUSION_PALETTES[i].bright,accent:FUSION_PALETTES[i].accent,paletteEdited:i!==0});}
@@ -3150,235 +3073,20 @@ window.fusionDraw=(time,camera,opening)=>{
   if(fusion.sleigh){c.save();c.fillStyle='#bccee6';c.globalAlpha=.6;c.font='32px serif';c.fillText('✧  ⋆  🦌  🛷',((time*33)%1950)-200,150+Math.sin(time*.3)*24);c.restore();}
  }
  c.restore();
- layoutPhotos(time);
+ if(expanded){const box=stage.getBoundingClientRect(),rx=Math.min(innerWidth*.39,box.width*.42),ry=Math.min(innerHeight*.18,box.height*.34);Array.from(orbit.children).forEach((el,i)=>{const a=i*TAU/photos.length+time*.13,depth=Math.sin(a);el.style.left=(box.left+box.width/2)+'px';el.style.top=(box.top+box.height*.53)+'px';el.style.transform='translate(-50%,-50%) translate('+Math.cos(a)*rx+'px,'+depth*ry+'px) rotate('+Math.cos(a)*8+'deg) scale('+(0.8+.15*depth)+')';el.style.zIndex=String(Math.round(20+depth*10));});}
 };
-/* Cached stage box: measuring it every frame was forcing layout on every gesture tick. */
-let stageBox=null,ringAngle=0,nextIndex=-1;
-function measureStage(){const r=stage.getBoundingClientRect();stageBox={left:r.left,top:r.top,width:r.width,height:r.height};}
-new ResizeObserver(measureStage).observe(stage);window.addEventListener('resize',measureStage,{passive:true});window.addEventListener('orientationchange',()=>{stageBox=null;},{passive:true});
-function setPhotoMode(mode){
- photoMode=mode;
- orbit.classList.toggle('mode-belt',mode==='belt');
- orbit.classList.toggle('mode-ring',mode==='ring');
- if(mode==='ring')expanded=true;
- orbit.hidden=!expanded;
- if(mode==='belt'){ringAngle=0;}else{ringAngle=(selectedPhoto/photos.length)*TAU;}
- for(const el of Array.from(orbit.children))el.style.willChange='transform';
-}
-/* belt mode: photos ride the garland spiral with the tree; ring mode: they orbit for selection. */
-function layoutPhotos(time){
- if(!expanded||!photos.length)return;
- if(!stageBox)measureStage();
- const box=stageBox,n=photos.length,photoCamera=cameraAt(time,reducedMotion.matches);
- const cards=Array.from(orbit.children);
- if(photoMode==='ring'){
-  const rx=Math.min(innerWidth*.39,box.width*.42),ry=Math.min(innerHeight*.18,box.height*.34),cx=box.left+box.width/2,cy=box.top+box.height*.53;
-  for(let i=0;i<cards.length;i++){
-   const a=i*TAU/n+ringAngle,depth=Math.sin(a),el=cards[i];
-   el.style.transform='translate(-50%,-50%) translate('+(Math.cos(a)*rx).toFixed(1)+'px,'+(depth*ry).toFixed(1)+'px) rotate('+(Math.cos(a)*8).toFixed(1)+'deg) scale('+(0.8+.15*depth).toFixed(3)+')';
-   el.style.left=cx+'px';el.style.top=cy+'px';
-   el.style.zIndex=String(Math.round(20+depth*10));
-  }
- }else{
-  /* Sample the same garland spiral the renderer draws, so photos sit on the garland. */
-  const rot=time*SETTINGS.rotationSpeed+(window.fusionRotation||0);
-  for(let i=0;i<cards.length;i++){
-   const t=(i+.5)/n,g=SETTINGS.garlandTurns*TAU,level=.10+.80*((i+.5)/n),along=((i+.5)/n*SETTINGS.garlandStreams)%1;
-   const theta=rot+g*t,radius=(TREE_RADIUS*Math.pow(1-level,TREE_TAPER)+.05);
-   const x=Math.cos(theta)*radius*1.02,y=TREE_HEIGHT*level,z=Math.sin(theta)*radius*1.02;
-   const visual=window.fusionVisual,sc=.12+.88*visual.expansion;const p=projectScenePoint(photoCamera,x*sc,.72+(y-.72)*sc,z*sc);
-   const el=cards[i];
-   el.style.left=((p.x*.5+.5)*box.width+box.left)+'px';
-   el.style.top=((.5-p.y*.5)*box.height+box.top)+'px';
-   el.style.transform='translate(-50%,-50%) scale('+(p.scale*.9).toFixed(3)+')';
-   el.style.zIndex=String(Math.round(30+p.scale*10));
-  }
- }
-}
-
-let pointer=null;stage.addEventListener('pointerdown',e=>{if(e.button!==0)return;pointer={x:e.clientX,id:e.pointerId};stage.setPointerCapture?.(e.pointerId);});stage.addEventListener('pointermove',e=>{if(!pointer||pointer.id!==e.pointerId)return;window.fusionRotation=(window.fusionRotation||0)-(e.clientX-pointer.x)/Math.max(160,stage.clientWidth)*TAU;pointer.x=e.clientX;repaint();});for(const ev of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(ev,()=>{pointer=null;});
+let pointer=null;stage.addEventListener('pointerdown',e=>{if(e.button!==0)return;pointer={x:e.clientX,id:e.pointerId};stage.setPointerCapture?.(e.pointerId);});stage.addEventListener('pointermove',e=>{if(!pointer||pointer.id!==e.pointerId)return;window.fusionRotation=(window.fusionRotation||0)+(e.clientX-pointer.x)/Math.max(160,stage.clientWidth)*TAU;pointer.x=e.clientX;repaint();});for(const ev of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(ev,()=>{pointer=null;});
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'){if(!$('.crystal-reveal').hidden)toggleGift(false);else if(viewer.open)closePhoto();else if(root.classList.contains('drawer-open'))openDrawer(false);else toggleShow(false);return;}
+ if(e.key==='Escape'){if(!$('.crystal-reveal').hidden)toggleGift(false);else if(viewer.open)viewer.close();else if(root.classList.contains('drawer-open'))openDrawer(false);else toggleShow(false);return;}
  if(e.key==='Tab'){const container=!$('.crystal-reveal').hidden?$('.crystal-reveal'):root.classList.contains('drawer-open')?drawer:null;if(container){const focusables=Array.from(container.querySelectorAll('button,input,textarea,[tabindex]')).filter(el=>!el.hidden&&!el.disabled&&el.getClientRects().length);const first=focusables[0],last=focusables.at(-1);if(e.shiftKey&&(document.activeElement===first||document.activeElement===container)){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}}return;}
  if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key.toLowerCase()==='h')toggleShow();else if(e.key===' '){e.preventDefault();pause();}else if(e.key.toLowerCase()==='r')replay();
 });
 if(music)audio.src=music.data;
 renderPhotos();apply();
-window.christmasFusion={
- setExpansion:value=>{if(Number.isFinite(value))window.fusionVisual.expansionTarget=Math.max(0,Math.min(1,value));},
- setMorph:(value,scatter=false)=>{if(Number.isInteger(value)&&value>=0&&value<4){window.fusionVisual.morphTarget=value;window.fusionVisual.scatterTarget=scatter?1:0;}},
- nextPhoto:()=>{if(!photos.length)return false;nextIndex=(nextIndex+1)%photos.length;showPhoto(nextIndex);return !!viewer.open;},
- /* Hand rotation only advances the angle; the running rAF loop paints it. No extra full repaint. */
- rotateBy:delta=>{if(Number.isFinite(delta))window.fusionRotation=(window.fusionRotation||0)+delta;},
- handActive:active=>{handEnabled=active;if(active&&photos.length&&!expanded){expanded=true;setPhotoMode(photoMode);renderPhotos();}},
- togglePhotoMode:()=>{if(!photos.length)return photoMode;setPhotoMode(photoMode==='belt'?'ring':'belt');notice(photoMode==='ring'?'照片已展开成环 · 左右移动手掌挑选':'照片已回到树上彩带');return photoMode;},
- spinRing:delta=>{if(!Number.isFinite(delta)||photoMode!=='ring'||!photos.length)return;ringAngle+=delta;const n=photos.length;const idx=((Math.round(-ringAngle/(TAU/n))%n)+n)%n;if(idx!==selectedPhoto)selectPhoto(idx);},
- currentPhotoMode:()=>photoMode,
- /* Pinch: hold to view full screen, release restores. */
- openSelectedPhoto:()=>{if(!photos.length)return false;if(!viewer.open)showPhoto(selectedPhoto);return viewer.open;},
- closeSelectedPhoto:()=>{if(viewer.open)closePhoto();},
- getState:()=>({...fusion,photos:photos.length,hasSecret:!!secret,hasMusic:!!music,expanded,selectedPhoto,handEnabled,frozen,photoMode,morph:window.fusionVisual.morphTarget,expansion:window.fusionVisual.expansionTarget,renderer:stage.dataset.renderer}),apply,replay,pause,save};
+window.christmasFusion={getState:()=>({...fusion,photos:photos.length,hasSecret:!!secret,hasMusic:!!music,expanded,frozen,renderer:stage.dataset.renderer}),apply,replay,pause,save};
 })();
 
-</script><script id="hand-core">/* Gesture math and camera lifecycle, dependency-free and injectable for tests. */
-(() => {
-'use strict';
-const TAU=Math.PI*2, clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
-class OneEuro {
- constructor(){this.reset();}
- reset(){this.value=null;this.last=null;this.velocity=0;}
- filter(x,dt){if(this.value===null){this.value=this.last=x;return x;}dt=clamp(dt,.008,.15);const alpha=c=>1/(1+1/(TAU*c*dt));this.velocity+=alpha(1.2)*((x-this.last)/dt-this.velocity);this.last=x;this.value+=alpha(2.2+.16*Math.abs(this.velocity))*(x-this.value);return this.value;}
-}
-/* Hand mode machine: palm pan rotates; fist->open toggles photo layout; pinch opens a photo while held. */
-class GestureCore {
- constructor(){this.reset();}
- reset(){this.identity=null;this.lastTime=null;this.x=new OneEuro();this.previousX=null;this.openness=.5;this.foldSince=null;this.openSince=null;this.folded=false;this.pinching=false;this.pinSince=null;this.releaseSince=null;}
- update(lm,identity,now,aspect=4/3){
-  const out={present:false,rotation:0,modeToggle:false,pinchStart:false,pinchEnd:false,openness:this.openness};
-  if(!lm||lm.length<21||Array.from({length:21},(_,i)=>i).some(i=>!lm[i]||!Number.isFinite(lm[i].x)||!Number.isFinite(lm[i].y))){this.reset();return out;}
-  const width=Math.hypot((lm[5].x-lm[17].x)*aspect,lm[5].y-lm[17].y);
-  if(width<.025){this.reset();return out;}
-  const first=this.identity!==identity||this.lastTime===null||now-this.lastTime>260;
-  if(first){const keepPinch=this.pinching;this.reset();this.pinching=keepPinch;this.identity=identity;}
-  const dt=this.lastTime===null?.04:(now-this.lastTime)/1000;this.lastTime=now;
-  const center=1-(lm[0].x+lm[9].x)/2;
-  const px=this.x.filter(center,dt),dx=this.previousX===null?0:px-this.previousX;this.previousX=px;
-  out.rotation=first||Math.abs(dx)>.12?0:-clamp(dx,-.05,.05)*TAU;
-  /* Openness = finger extension ratio; palm size independent. */
-  const wrist=lm[0];let sum=0;
-  for(const [tip,pip] of [[8,6],[12,10],[16,14],[20,18]]){
-   const t=Math.hypot((lm[tip].x-wrist.x)*aspect,lm[tip].y-wrist.y),p=Math.hypot((lm[pip].x-wrist.x)*aspect,lm[pip].y-wrist.y);
-   sum+=clamp((t/Math.max(1e-4,p)-1.0)/.42,0,1);
-  }
-  this.openness=this.openness*.6+(sum/4)*.4;
-  out.openness=this.openness;
-  /* fist -> open toggles layout once; requires a real fold first. */
-  if(this.openness<.30){if(this.foldSince===null)this.foldSince=now;}else this.foldSince=null;
-  if(this.foldSince!==null&&now-this.foldSince>=120)this.folded=true;
-  if(this.openness>.62){if(this.openSince===null)this.openSince=now;}else this.openSince=null;
-  if(this.folded&&this.openSince!==null&&now-this.openSince>=120){out.modeToggle=true;this.folded=false;this.foldSince=null;this.openSince=null;}
-  /* Pinch edges: hold to view, release restores. Palm-width normalized with hysteresis. */
-  const ratio=Math.hypot((lm[4].x-lm[8].x)*aspect,lm[4].y-lm[8].y)/width;
-  if(ratio<.26){this.releaseSince=null;if(!this.pinching){if(this.pinSince===null)this.pinSince=now;if(now-this.pinSince>=80){out.pinchStart=true;this.pinching=true;this.pinSince=null;}}}
-  else if(ratio>.42){this.pinSince=null;if(this.releaseSince===null)this.releaseSince=now;if(this.pinching&&now-this.releaseSince>=80){out.pinchEnd=true;this.pinching=false;this.releaseSince=null;}}
-  else {this.pinSince=null;this.releaseSince=null;}
-  out.present=true;out.ratio=ratio;return out;
- }
-}
-/* V3.1 physical left/right labels: unmirrored camera input, mirrored preview only. */
-function fingerCount(lm,aspect=4/3){
- if(!lm||lm.length<21)return 0;
- const d=(a,b)=>Math.hypot((a.x-b.x)*aspect,a.y-b.y);
- let count=0;for(const [tip,pip]of [[8,6],[12,10],[16,14],[20,18]])if(d(lm[tip],lm[0])>d(lm[pip],lm[0])*1.18)count++;
- const palm=(d(lm[5],lm[17])||.01);const thumbTucked=d(lm[4],lm[9])<palm*.9;
- return count===4&&!thumbTucked?5:thumbTucked?count:0;
-}
-class DualGestureCore {
- constructor(){this.reset();}
- reset(){this.left=new GestureCore();this.right=new GestureCore();this.expansion=1;this.filter=new OneEuro();this.shape=0;this.candidate=null;this.since=0;this.viewing=false;this.last=null;}
- update(result,now,aspect=4/3){
- const hands={};for(let i=0;i<(result?.landmarks?.length||0);i++){const side=result.handedness?.[i]?.[0]?.categoryName;if((side==='Left'||side==='Right')&&!hands[side])hands[side]=result.landmarks[i];}
- const l=this.left.update(hands.Left,'Left',now,aspect),r=this.right.update(hands.Right,'Right',now,aspect);
- const out={present:l.present||r.present,expansion:null,morph:null,scatter:false,rotation:0,pinchStart:false,pinchEnd:false,priority:'none'};
- if(this.viewing&&(!l.present||l.pinchEnd)){out.pinchEnd=true;this.viewing=false;}
- const count=r.present?fingerCount(hands.Right,aspect):0;
- // Two clearly open palms only: a left pinch must not be swallowed just because a right hand is also visible.
- if(l.present&&r.present&&l.openness>.65&&r.openness>.65&&l.ratio>.42&&r.ratio>.42){
-  const center=h=>(h[0].x+h[9].x)/2;const distance=Math.abs(center(hands.Left)-center(hands.Right));
-  const target=clamp((distance-.12)/.50,0,1),dt=this.last===null?.04:(now-this.last)/1000;
-  const smooth=this.filter.filter(target,dt);if(Math.abs(smooth-this.expansion)>.015)this.expansion=smooth;
-  out.expansion=this.expansion;out.priority='expand';this.candidate=null;
- }else if(l.pinchStart||this.viewing){out.priority='photo';if(l.pinchStart){out.pinchStart=true;this.viewing=true;}}
- else if(r.present&&count>=1){
-  out.priority='shape';if(this.candidate!==count){this.candidate=count;this.since=now;}
-  if(now-this.since>=160){out.morph=count===5?1:count-1;out.scatter=count===5;this.shape=out.morph;}
-  if(count===5)out.rotation=r.rotation;
- }else {this.candidate=null;out.rotation=r.present?r.rotation:l.present?l.rotation:0;out.priority=out.present?'pan':'none';}
- if(!l.present)this.left.reset();if(!r.present)this.right.reset();this.last=now;return out;
- }
-}
-class CameraSession {
- constructor(deps){this.d=deps;this.generation=0;this.state='off';this.stream=null;this.model=null;this.timer=null;this.lastVideo=-1;this.lastStamp=0;}
- status(state,text){this.state=state;this.d.onStatus?.(state,text);}
- stop(text='手控已关闭 · 可继续触屏操作'){
-  ++this.generation;if(this.timer!==null)this.d.cancel(this.timer);this.timer=null;
-  this.d.video.pause?.();this.d.video.srcObject=null;
-  if(this.stream)for(const track of this.stream.getTracks())track.stop();this.stream=null;
-  this.model?.close?.();this.model=null;this.lastVideo=-1;this.lastStamp=0;this.d.onFrame?.(null);this.status('off',text);
- }
- async start(){
-  if(this.state!=='off'&&this.state!=='error')return;
-  const token=++this.generation;const live=()=>token===this.generation;
-  try{
-   if(!this.d.secure)throw Error('请在 HTTPS 或 localhost 中启用摄像头');
-   if(!this.d.media?.getUserMedia)throw Error('当前浏览器没有可用摄像头接口');
-   this.status('loading','正在联网加载手势模型；可随时停止');
-   const factory=await this.d.load();if(!live())return;
-   let model;try{model=await factory('GPU');}catch(e){if(!live())return;model=await factory('CPU');}
-   if(!live()){model?.close?.();return;}this.model=model;
-   this.status('requesting','请允许前置摄像头；画面只在本机识别');
-   const stream=await this.d.media.getUserMedia({audio:false,video:{facingMode:'user',width:{ideal:640},height:{ideal:480},frameRate:{ideal:30,max:30}}});
-   if(!live()){for(const t of stream.getTracks())t.stop();return;}
-   this.stream=stream;this.d.video.srcObject=stream;
-   for(const track of stream.getTracks())track.addEventListener?.('ended',()=>{if(live())this.stop('摄像头已断开 · 可重新启用');},{once:true});
-   await this.d.video.play();if(!live())return;
-   this.status('running','寻找手掌 · 张开放进画面');this.tick(token);
-  }catch(e){if(!live())return;this.stop();const name=e?.name||'';this.status('error',name==='NotAllowedError'?'摄像头权限被拒绝 · 可继续触屏':name==='NotFoundError'?'未找到摄像头 · 可继续触屏':name==='NotReadableError'?'摄像头被占用 · 请关闭其他相机':(e?.message||'手控启动失败')+' · 可继续触屏');}
- }
- tick(token){
-  if(token!==this.generation||this.state!=='running')return;
-  const started=this.d.now();
-  try{
-   const video=this.d.video;
-   if(video.readyState>=2&&video.currentTime!==this.lastVideo){this.lastVideo=video.currentTime;const stamp=Math.max(this.lastStamp+.01,started);this.lastStamp=stamp;const result=this.model.detectForVideo(video,stamp);this.d.onFrame?.(result,stamp);}
-  }catch(e){this.stop();this.status('error','手势识别中断 · 请重新启用或继续触屏');return;}
-  if(token===this.generation)this.timer=this.d.schedule(()=>this.tick(token),Math.max(33,this.d.now()-started>50?66:33));
- }
-}
-globalThis.ChristmasHand={GestureCore,DualGestureCore,fingerCount,CameraSession,OneEuro,wrap:a=>Math.atan2(Math.sin(a),Math.cos(a))};
-})();
-</script><script id="hand-control">/* MediaPipe is imported only after the user's explicit enable click. Frames never leave the device. */
-(() => {
-'use strict';
-const $=s=>document.querySelector(s), api=window.christmasFusion, video=$('#hand-video');
-const status=$('#hand-status'), enable=$('#hand-enable'), stop=$('#hand-stop'), panel=$('#hand-preview');
-const core=new ChristmasHand.DualGestureCore();
-let hadHand=false, viewing=false;
-const BASE='https://unpkg.com/@mediapipe/tasks-vision@1.2.0/';
-const MODEL='https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task';
-async function load(){
- const vision=await import(BASE+'vision_bundle.mjs');
- const files=await vision.FilesetResolver.forVisionTasks(BASE+'wasm');
- return delegate=>vision.HandLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:MODEL,delegate},runningMode:'VIDEO',numHands:2,minHandDetectionConfidence:.6,minHandPresenceConfidence:.6,minTrackingConfidence:.6});
-}
-let lastMessage='';function message(text){if(text===lastMessage)return;lastMessage=text;status.textContent=text;$('#hand-preview-status').textContent=text;}
-function hint(state){return state==='ring'?'照片环 · 左右移动挑选 · 捏合查看':'照片贴在彩带上 · 左右移动转动树';}
-const session=new ChristmasHand.CameraSession({video,secure:!!window.isSecureContext,media:navigator.mediaDevices,load,
- now:()=>performance.now(),schedule:(fn,ms)=>setTimeout(fn,ms),cancel:id=>clearTimeout(id),
- onStatus(state,text){const busy=state==='running'||state==='loading'||state==='requesting';enable.disabled=busy;stop.disabled=!busy;panel.hidden=!busy;message(text);
-  if(!busy){core.reset();hadHand=false;if(viewing){viewing=false;api.closeSelectedPhoto();}api.handActive(false);}},
- onFrame(result,stamp){
-  const output=core.update(result,stamp||performance.now(),(video.videoWidth||640)/(video.videoHeight||480));
-  if(!output.present){if(hadHand)message('未找到双手 · 保持当前形态，单手仍可平移');hadHand=false;if(viewing){viewing=false;api.closeSelectedPhoto();}return;}
-  if(!hadHand){api.handActive(true);hadHand=true;}
-  if($('#atelier').classList.contains('drawer-open')||!$('.crystal-reveal').hidden)return;
-  if(output.expansion!==null)api.setExpansion(output.expansion);
-  if(output.morph!==null)api.setMorph(output.morph,output.scatter);
-  if(!viewing&&output.rotation)api.rotateBy(output.rotation);
-  if(output.pinchStart){viewing=api.nextPhoto();message(viewing?'左手捏合 · 松开照片归位，下次继续下一张':'请先导入照片');}
-  if(output.pinchEnd&&viewing){viewing=false;api.closeSelectedPhoto();}
-  if(!viewing)message(output.priority==='expand'?'双掌拉开 / 合十控制展开度':'左手捏合看下一张 · 右手1树/2云/3环/4心/5散开拖星云');
- }
-
-});
-enable.onclick=()=>{core.reset();hadHand=false;session.start();};
-stop.onclick=()=>session.stop();
-$('#hand-preview-stop').onclick=()=>session.stop();
-document.addEventListener('visibilitychange',()=>{if(document.hidden)session.stop('页面退到后台，摄像头已关闭；回来后请手动启用');});
-window.addEventListener('pagehide',()=>session.stop('页面离开，摄像头已关闭'));
-window.christmasHandControl={stop:()=>session.stop(),getState:()=>session.state};
-})();
 </script>
 </div></body>
 </html>
