@@ -15,7 +15,7 @@
 | 版本 | 名称 | 在线观看 | 体积 | 一句话说明 |
 | --- | --- | --- | --- | --- |
 | **v1** | 融合版 | [打开 v1](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v1-fusion/) | 197,993 B | 把「定制操作界面」嫁接到「粒子圣诞树动画」上，第一版能用的融合体 |
-| **v2** ⭐ | 心意版 | [打开 v2](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v2-heart/) | 200,933 B | 去掉多余入口、点空白关面板、雪花加大、新增「To 某某某」 |
+| **v2** ⭐ | 心意版 | [打开 v2](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v2-heart/) | 201,447 B | 去掉多余入口、点空白关面板、雪花加大、新增「To 某某某」 |
 
 > 每个版本都是**单文件 HTML**，可以单独下载、离线打开、直接发给别人。**两个版本都完全离线可用，不需要摄像头，也不需要联网。**
 
