@@ -46,8 +46,6 @@
 | --- | --- | --- | --- |
 | v1 | 融合版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v1-fusion/) | 197,993 B |
 | v2 | 心意版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v2-heart/) | 200,933 B |
-| v3 | 跟手修正版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v3-drag-fix/) | 200,933 B |
-| v4 | 手控心意版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v4-hand/) | 215,271 B |
 | v5 | 手控丝带版 | [打开](https://guoyanchao666-bit.github.io/html2/christmas-tree/versions/v5-hand-ribbon/) | 219,444 B |
 
 **详细版本区别、开发历程、以及「想自己做一个」的思路与避坑指南，看 [版本档案馆](https://github.com/guoyanchao666-bit/html2/blob/main/christmas-tree/README.md)。**
